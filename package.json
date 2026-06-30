@@ -1,0 +1,16 @@
+{
+  "name": "hira-x-v2-clean",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vercel dev",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@vercel/node": "latest"
+  },
+  "devDependencies": {
+    "vercel": "latest"
+  }
+}
